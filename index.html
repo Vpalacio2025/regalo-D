@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#130e0c">
+  <meta name="description" content="Una historia sobre Gaara, el dolor, la amistad y la esperanza.">
+  <title>El recuerdo de Gaara</title>
+  <link rel="preload" as="image" href="assets/images/Figura%20solitaria%20bajo%20el%20kanji%20del%20amor.gif">
+  <link rel="preload" as="image" href="assets/images/Gaara%20despierta%20bajo%20el%20polvo.gif">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="experience" class="experience stage-intro" aria-live="polite">
+    <section id="intro" class="scene intro-scene active" aria-label="Figura solitaria bajo el kanji del amor">
+      <img class="preload-gif" src="assets/images/Figura%20solitaria%20bajo%20el%20kanji%20del%20amor.gif" alt="Gaara, una figura solitaria bajo el kanji del amor">
+      <div class="preload-shade"></div>
+      <div class="preload-title">
+        <span class="preload-kanji" aria-label="amor">愛</span>
+        <span class="tap-hint"><b></b> PULSA EN CUALQUIER LUGAR</span>
+      </div>
+    </section>
+
+    <section id="awakening" class="scene awakening-scene" aria-label="Gaara despierta bajo el polvo" aria-hidden="true">
+      <img class="awakening-gif" data-src="assets/images/Gaara%20despierta%20bajo%20el%20polvo.gif" alt="Gaara despierta bajo el polvo">
+      <div class="awakening-shade"></div>
+      <p class="awakening-hint">PULSA PARA CONTINUAR</p>
+    </section>
+
+    <section id="eyeScene" class="scene eye-scene" aria-hidden="true">
+      <div class="eye-image"></div>
+      <div class="eye-zoom-vignette"></div>
+      <div class="eye-flash"></div>
+      <p class="eye-caption">RECUERDA</p>
+    </section>
+
+    <section id="story" class="scene story-scene" aria-hidden="true">
+      <div class="story-blackout"></div>
+      <div class="story-inner">
+        <span id="chapterEyebrow" class="eyebrow"></span>
+        <h2 id="chapterTitle"></h2>
+        <p id="chapterText"></p>
+        <blockquote id="chapterNote"></blockquote>
+        <div class="story-bottom"><span id="chapterCount"></span><span class="continue-hint">PULSA EN CUALQUIER LUGAR PARA CONTINUAR ↗</span></div>
+      </div>
+      <div class="story-progress"><span id="progressBar"></span></div>
+    </section>
+
+    <section id="ending" class="scene ending-scene" aria-hidden="true">
+      <div class="ending-background"></div><div class="ending-shade"></div>
+      <div class="ending-message">
+        <span class="eyebrow">UN ÚLTIMO RECUERDO</span>
+        <div class="love-mark">愛</div>
+        <h2>Para mí, tú eres como Gaara,</h2>
+        <p>porque a pesar de todo el peso en tu corazón, todo lo malo que has vivido, y todos los problemas que te ha dado la vida, sigues aquí, por ti y por los demás.</p>
+        <strong>Por eso siempre serás la mejor persona que puede existir.</strong>
+        <div class="ending-rule"></div>
+        <span class="signature">CON CARIÑO</span>
+        <button id="restart" type="button">VOLVER A VER ↗</button>
+        <button id="openLetter" class="letter-open" type="button">CARTA</button>
+      </div>
+    </section>
+    <dialog id="letterDialog" class="letter-dialog" aria-labelledby="letterTitle">
+      <article class="letter-paper">
+        <button id="closeLetter" class="letter-close" type="button" aria-label="Cerrar la carta">×</button>
+        <span class="eyebrow">UNAS PALABRAS PARA TI</span>
+        <h2 id="letterTitle">Querida Daila,</h2>
+        <p>Hemos vivido mucho tiempo juntos. Aprendí lo que te gusta, lo que no, lo que odias y lo que te duele. Siempre he tratado, y trataré, de que seas feliz; siempre miraré por ti cuando tú no lo hagas.</p>
+        <p>Esto lo hago por cariño. Aunque hoy no fuera un día tan especial, tú te mereces esto y mucho más: el cariño que siempre te daré cuando lo necesites. Eres una persona muy importante en mi vida. Espero que disfrutes tu día y que vuelvas a esta cartita siempre que lo desees.</p>
+        <p>Yo siempre pensaré en ti, así que crece y mejora, sabiendo que nunca te dejaré sola.</p>
+        <p class="letter-signature">Con cariño,<br>V.</p>
+      </article>
+    </dialog>
+    <div class="sound-control"><button id="soundToggle" type="button" aria-label="Activar o silenciar el sonido ambiental">♫ <span>SONIDO: ACTIVADO</span></button></div>
+    <div id="transitionCurtain" class="transition-curtain"></div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
